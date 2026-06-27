@@ -1,16 +1,16 @@
 {
   "files": {
     "main.css": "/imad-portfolio/static/css/main.6df8a09a.css",
-    "main.js": "/imad-portfolio/static/js/main.f37266cb.js",
+    "main.js": "/imad-portfolio/static/js/main.b63f17d4.js",
     "static/js/453.0101ac7f.chunk.js": "/imad-portfolio/static/js/453.0101ac7f.chunk.js",
     "static/media/code.jpg": "/imad-portfolio/static/media/code.4237529ba4e92d9807cc.jpg",
     "index.html": "/imad-portfolio/index.html",
     "main.6df8a09a.css.map": "/imad-portfolio/static/css/main.6df8a09a.css.map",
-    "main.f37266cb.js.map": "/imad-portfolio/static/js/main.f37266cb.js.map",
+    "main.b63f17d4.js.map": "/imad-portfolio/static/js/main.b63f17d4.js.map",
     "453.0101ac7f.chunk.js.map": "/imad-portfolio/static/js/453.0101ac7f.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.6df8a09a.css",
-    "static/js/main.f37266cb.js"
+    "static/js/main.b63f17d4.js"
   ]
 }
